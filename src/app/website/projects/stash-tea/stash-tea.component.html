@@ -1,3 +1,533 @@
-<p>
-  stash-tea works!
-</p>
+<section id="jelly-belly" class="project-hero">
+  <div class="d-flex align-items-center justify-content-center">
+    <video
+      #storyVideo
+      class="video-grid"
+      [class.hero-belly--scrolled]="isScrolled"
+      alt="Stash Tea HeroVideo"
+      autoplay
+      muted
+      [muted]="true"
+      loop
+      playsinline
+      webkit-playsinline
+      preload="auto"
+      disablePictureInPicture
+      controlslist="nodownload nofullscreen noremoteplayback">
+      <source src="assets/video/stash-tea/hero-stash.mp4" type="video/mp4">
+    </video>
+    <!-- <img class="hero-belly d-none d-lg-block" [class.hero-belly--scrolled]="isScrolled" src="assets/images/projects/stash-tea/hero-stash.webp" alt="Stash Tea HeroImage"/>
+    <img class="hero-belly d-block d-lg-none" [class.hero-belly--scrolled]="isScrolled" src="assets/images/projects/stash-tea/hero-mobile.webp" alt="Stash Tea HeroImage"/> -->
+  </div>
+</section>
+
+<section class="container padding-8">
+  <div class="d-flex flex-column flex-lg-row align-items-start justify-content-between gap-5 gap-lg-0 px-2 px-md-2 px-lg-0">
+    <div class="d-flex flex-row align-items-start justify-content-between container">
+      <div class="d-flex flex-column align-items-start justify-content-start gap-1 col">
+        <h5 class="m-0 project-subtitle">Brand</h5>
+        <p class="m-0 project-detail">Stash Tea</p>
+      </div>
+      <div class="d-flex flex-column align-items-start justify-content-end justify-content-lg-start gap-1 col-lg">
+        <h5 class="m-0 project-subtitle">Industry</h5>
+        <p class="m-0 project-detail">Food & Beverage</p>
+      </div>
+    </div>
+    <div class="d-flex flex-row align-items-start justify-content-between container">
+      <div class="d-flex flex-column align-items-start justify-content-start gap-1 col-8">
+        <h5 class="m-0 project-subtitle">My Role</h5>
+        <p class="m-0 project-detail">UX/UI Team Coordination ·Handoff for DEV</p>
+        <p class="m-0 project-detail">·Accessibility  · QA</p>
+      </div>
+      <div class="d-flex flex-column align-items-start justify-content-start gap-1">
+        <h5 class="m-0 project-subtitle">Agency</h5>
+        <p class="m-0 project-detail">121 Corp</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="padding-section d-flex flex-column align-items-start justify-content-center container gap-section">
+  <div class="d-flex flex-column container align-items-end justify-content-end mt-5 px-lg-0 px-2 col-12 mb-4">
+    <div class="d-flex align-items-start justify-content-start gap-4 title-container col-12">
+      <h2 class="title-project text-capitalize">Stash Tea: a design system that transforms with every flavor</h2>
+    </div>
+    <div class="d-flex text-content align-items-end justify-content-start">
+      <p class="m-0 col-12">Complete redesign of an e-commerce platform featuring automated hyper-personalization based on product variety, a focus on accessibility, and a 30% increase in sales during the first month.</p>
+    </div>
+  </div>
+  <div class="text-content gap-4 d-flex flex-column">
+    <h3 class="m-0 subtitle-project text-capitalize">Key Objectives</h3>
+    <ol class="d-flex flex-column list-gap mb-0">
+      <li class="m-0 list-project">Completely redesign a digital platform that failed to reflect the product's core values, the brand's spirit, its vibrant colors, or its diverse range of flavors.</li>
+      <li class="m-0 list-project">Address accessibility issues on the website.</li>
+      <li class="m-0 list-project">Provide an enjoyable shopping experience for users on the website.</li>
+    </ol>
+  </div>
+</section>
+
+<section class="padding-section d-flex flex-column align-items-start justify-content-center container gap-section mt-0 pt-0">
+  <div class="text-content gap-4 d-flex flex-column">
+    <h3 class="m-0 subtitle-project text-capitalize">1. The Starting Point</h3>
+    <p class="m-0">Stash Tea offers a very wide range of teas, each with its own distinct personality—featuring different colors, flavors, ingredients, and moods. However, the digital platform treated all products the same; it failed to reflect the products' values, the brand's spirit, or the diversity of its catalog.</p>
+  </div>
+</section>
+
+<section class="container px-4 px-lg-3">
+  <img class="image-project" src="assets/images/projects/stash-tea/image-1.png" alt="Stash Tea Project Image"/>
+</section>
+
+<section class="padding-section d-flex flex-column align-items-start justify-content-center container gap-section">
+  <div class="text-content gap-4 d-flex flex-column">
+    <h3 class="m-0 subtitle-project text-capitalize">Problems to Solve:</h3>
+    <ul class="d-flex flex-column list-gap mb-0">
+      <li class="m-0 list-project">A generic experience that failed to convey the brand's personality.</li>
+      <li class="m-0 list-project">Product pages lacking visual differentiation between varieties.</li>
+      <li class="m-0 list-project">A large catalog that was difficult to navigate.</li>
+      <li class="m-0 list-project">Accessibility issues</li>
+      <li class="m-0 list-project">A non-intuitive and disorganized shopping experience.da.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="padding-section d-flex flex-column align-items-start justify-content-center container gap-section mt-0 pt-0">
+  <div class="text-content gap-4 d-flex flex-column">
+    <h3 class="m-0 subtitle-project text-capitalize">2. The Challenge</h3>
+    <p class="m-0">Develop a highly robust and dynamic design system capable of offering automatic customization—backgrounds, typefaces, buttons, and visual styles—that adapt to the specific characteristics of each product variant.</p>
+    <p class="m-0">The question was:</p>
+    <div class="d-flex flex-row align-items-start gap-2">
+      <!-- Version Desktop -->
+      <svg class="quote__graphic d-none d-lg-block" viewBox="0 0 18 90" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path d="M4 2 C1 2 0 5 0 8 C0 11 2 13 5 13
+              C4 16 3 18 1 20 L3 21
+              C7 17 8 13 8 8 C8 4 7 2 4 2 Z" fill="#8499B7" />
+        <path d="M12 2 C9 2 8 5 8 8 C8 11 10 13 13 13
+              C12 16 11 18 9 20 L11 21
+              C15 17 16 13 16 8 C16 4 15 2 12 2 Z" fill="#8499B7" />
+        <path d="M8 25 V50" stroke="#8499B7" stroke-width="1.2" fill="none" />
+      </svg>
+
+      <!-- Version iPad -->
+      <svg class="quote__graphic d-none d-md-block d-lg-none" viewBox="0 0 18 90" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path d="M4 2 C1 2 0 5 0 8 C0 11 2 13 5 13
+              C4 16 3 18 1 20 L3 21
+              C7 17 8 13 8 8 C8 4 7 2 4 2 Z" fill="#8499B7" />
+        <path d="M12 2 C9 2 8 5 8 8 C8 11 10 13 13 13
+              C12 16 11 18 9 20 L11 21
+              C15 17 16 13 16 8 C16 4 15 2 12 2 Z" fill="#8499B7" />
+        <path d="M8 25 V50" stroke="#8499B7" stroke-width="1.2" fill="none" />
+      </svg>
+
+      <!-- Version Mobile -->
+      <svg class="quote__graphic d-block d-md-none d-lg-none" viewBox="0 0 18 90" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path d="M4 2 C1 2 0 5 0 8 C0 11 2 13 5 13
+              C4 16 3 18 1 20 L3 21
+              C7 17 8 13 8 8 C8 4 7 2 4 2 Z" fill="#8499B7" />
+        <path d="M12 2 C9 2 8 5 8 8 C8 11 10 13 13 13
+              C12 16 11 18 9 20 L11 21
+              C15 17 16 13 16 8 C16 4 15 2 12 2 Z" fill="#8499B7" />
+        <path d="M8 25 V100" stroke="#8499B7" stroke-width="1.2" fill="none" />
+      </svg>
+
+      <p class="m-0 fst-italic">How do we design a single system that can look different for over 250 flavors while remaining consistent, accessible, and easy to maintain?</p>
+    </div>
+  </div>
+</section>
+
+<section class="container px-4 px-lg-3">
+  <img class="image-project" src="assets/images/projects/stash-tea/image-2.png" alt="Stash Tea Project Image"/>
+</section>
+
+<section class="padding-section d-flex flex-column align-items-start justify-content-center container gap-section">
+  <div class="text-content gap-4 d-flex flex-column">
+    <h3 class="m-0 subtitle-project text-capitalize">3. How do we work as a team?</h3>
+    <ul class="d-flex flex-column list-gap mb-0">
+      <li class="m-0 list-project">We divided the site into areas (discovery and catalog, product, purchasing, content, and brand).</li>
+      <li class="m-0 list-project">We established regular sessions with the development team to address implementation questions, as well as sync-ups with the client.</li>
+      <li class="m-0 list-project">We documented decisions so that the team could work in parallel.</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <div class="container px-4 px-lg-3">
+    <img class="image-project" src="assets/images/projects/stash-tea/image-3.png" alt="Stash Tea Project Image">
+  </div>
+</section>
+
+<section class="padding-section d-flex flex-column align-items-start justify-content-center container gap-section">
+  <div class="text-content gap-4 d-flex flex-column">
+    <h3 class="m-0 subtitle-project text-capitalize">4. Three principles we established to define the website.</h3>
+    <p class="m-0 list-project"><strong class="m-0 list-project">1. Each flavor deserves its own identity.</strong> he design adapts to the product—not the other way around.</p>
+    <p class="m-0 list-project"><strong class="m-0 list-project">2. Customize without compromising.</strong> Every variation must respect contrast, legibility, and consistency.</p>
+    <p class="m-0 list-project"><strong class="m-0 list-project">3. The act of purchasing should be part of the experience.</strong> Every step toward a purchase upholds the spirit of the brand.</p>
+  </div>
+</section>
+
+<section class="container px-4 px-lg-3">
+  <img class="image-project" src="assets/images/projects/stash-tea/image-4.png" alt="Stash Tea Project Image"/>
+</section>
+
+<section class="padding-section d-flex flex-column align-items-start justify-content-center container gap-section">
+  <div class="text-content gap-4 d-flex flex-column">
+    <h3 class="m-0 subtitle-project text-capitalize">5. Wireframes</h3>
+    <p class="m-0 col-11">With such an extensive catalog, the structure was the first challenge. We redesigned the information architecture so that users could explore the offerings in various ways:</p>
+  </div>
+  <div class="text-content gap-4 d-flex flex-column">
+    <ul>
+      <li class="mb-4 list-project"><strong class="m-0 list-project">By flavor</strong> (citrus, fruity, floral, spicy, sweet, among others).</li>
+      <li class="mb-4 list-project"><strong class="m-0 list-project">By mood</strong> (relaxing, comforting, energizing, among others).</li>
+      <li class="mb-4 list-project"><strong class="m-0 list-project">By type</strong> (black, green, herbal, chai) and by format (tea bags, loose leaf, lattes).</li>
+      <li class="list-project">Including a quiz that recommends the ideal tea.</li>
+    </ul>
+    <!-- <p class="m-0 list-project"><strong class="m-0 list-project">By flavor</strong> (citrus, fruity, floral, spicy, sweet, among others).</p>
+    <p class="m-0 list-project"><strong class="m-0 list-project">By mood</strong> (relaxing, comforting, energizing, among others).</p>
+    <p class="m-0 list-project"><strong class="m-0 list-project">By type</strong> (black, green, herbal, chai) and by format (tea bags, loose leaf, lattes).</p>
+    <p class="m-0 list-project">Including a quiz that recommends the ideal tea.</p> -->
+  </div>
+</section>
+
+<section class="carousel-container">
+  <div class="text-content container d-flex flex-row align-items-center justify-content-between mb-4 px-4 px-lg-3">
+    <p class="m-0 col-12 col-lg-8">
+      The wireframes defined the website flow, as well as where the design could be changed and where it could not.
+    </p>
+    <div class="carousel-arrows d-none d-lg-flex">
+      <button type="button" (click)="prevSlide(0)" aria-label="Previous slide">
+        <svg xmlns="http://www.w3.org/2000/svg" width="1.3em" height="1.3em" viewBox="0 0 12 12">
+          <path d="M0 0h12v12H0z" fill="none" />
+          <path fill="#000" d="M7.5 10a.47.47 0 0 1-.35-.15l-3.5-3.5c-.2-.2-.2-.51 0-.71l3.5-3.5c.2-.2.51-.2.71 0s.2.51 0 .71L4.71 6l3.15 3.15c.2.2.2.51 0 .71c-.1.1-.23.15-.35.15z" />
+        </svg>
+      </button>
+
+      <button type="button" (click)="nextSlide(0)" aria-label="Next slide">
+        <svg xmlns="http://www.w3.org/2000/svg" width="1.3em" height="1.3em" viewBox="0 0 12 12">
+          <path d="M0 0h12v12H0z" fill="none" />
+          <path fill="#000" d="M4.5 10a.47.47 0 0 1-.35-.15c-.2-.2-.2-.51 0-.71L7.3 5.99L4.15 2.84c-.2-.2-.2-.51 0-.71s.51-.2.71 0l3.5 3.5c.2.2.2.51 0 .71l-3.5 3.5c-.1.1-.23.15-.35.15z" />
+        </svg>
+      </button>
+    </div>
+  </div>
+    <app-carousel [slides]="firstSlides"></app-carousel>
+</section>
+
+<section class="padding-section d-flex flex-column align-items-start justify-content-center container gap-section">
+  <div class="text-content gap-4 d-flex flex-column">
+    <h3 class="m-0 subtitle-project text-capitalize">6. Creative proposal</h3>
+    <p class="m-0 list-project">
+      <strong>The brand already possessed a strong personality:</strong> vibrant colors and a vast array of flavors. The creative challenge was to translate that energy onto the screen without everything looking the same. The proposed solution was a simple concept: each flavor is a world of its own.Instead of using a neutral template for the entire product range, the approach was for each variety to speak with its own visual voice—using its unique personality (ingredients, color, mood) as the starting point for the design system.
+    </p>
+    <p class="m-0">
+      Instead of using a neutral template for the entire product range, the approach was for each variety to speak with its own visual voice—using its unique personality (ingredients, color, mood) as the starting point for the design system.
+    </p>
+    <div class="d-flex flex-column list-gap mb-0 ps-0">
+      <p class="m-0 list-project"><strong>The approach:</strong></p>
+    </div>
+    <ul class="d-flex flex-column list-gap mb-0">
+      <li class="m-0 list-project"><strong>Color with a backstory:</strong> the palette for each theme is derived from the tea's ingredients.</li>
+      <li class="m-0 list-project"><strong>Typography with character:</strong> the typographic voice shifts according to the temperament of the flavor (for instance, softer for a relaxing tea, and bolder for an energizing one).</li>
+      <li class="m-0 list-project"><strong>Buttons with personality:</strong> the shape and style of the buttons convey the tone of each variety.</li>
+      <li class="m-0 list-project"><strong>Mood-based navigation:</strong> discover tea based on how you want to feel, in addition to searching by type or format.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="carousel-container">
+  <div class="text-content container d-flex flex-row align-items-center justify-content-between mb-4 px-4 px-lg-3">
+    <p class="m-0 col-12 col-lg-8">
+      Brand mood board (colors, ingredients, moods).
+    </p>
+    <div class="carousel-arrows d-none d-lg-flex">
+      <button type="button" (click)="prevSlide(1)" aria-label="Previous slide">
+        <svg xmlns="http://www.w3.org/2000/svg" width="1.3em" height="1.3em" viewBox="0 0 12 12">
+          <path d="M0 0h12v12H0z" fill="none" />
+          <path fill="#000" d="M7.5 10a.47.47 0 0 1-.35-.15l-3.5-3.5c-.2-.2-.2-.51 0-.71l3.5-3.5c.2-.2.51-.2.71 0s.2.51 0 .71L4.71 6l3.15 3.15c.2.2.2.51 0 .71c-.1.1-.23.15-.35.15z" />
+        </svg>
+      </button>
+
+      <button type="button" (click)="nextSlide(1)" aria-label="Next slide">
+        <svg xmlns="http://www.w3.org/2000/svg" width="1.3em" height="1.3em" viewBox="0 0 12 12">
+          <path d="M0 0h12v12H0z" fill="none" />
+          <path fill="#000" d="M4.5 10a.47.47 0 0 1-.35-.15c-.2-.2-.2-.51 0-.71L7.3 5.99L4.15 2.84c-.2-.2-.2-.51 0-.71s.51-.2.71 0l3.5 3.5c.2.2.2.51 0 .71l-3.5 3.5c-.1.1-.23.15-.35.15z" />
+        </svg>
+      </button>
+    </div>
+  </div>
+    <app-carousel [slides]="secondSlides"></app-carousel>
+</section>
+<section class="carousel-container">
+  <div class="text-content container d-flex flex-row align-items-center justify-content-between mb-4 px-4 px-lg-3">
+    <p class="m-0 col-12 col-lg-8">
+      As we transitioned the concept into a scalable system, our team encountered several creative challenges in maintaining logical consistency across the entire site, given the various colors and contrasts required for a high-quality user experience.
+    </p>
+    <div class="carousel-arrows d-none d-lg-flex">
+      <button type="button" (click)="prevSlide(2)" aria-label="Previous slide">
+        <svg xmlns="http://www.w3.org/2000/svg" width="1.3em" height="1.3em" viewBox="0 0 12 12">
+          <path d="M0 0h12v12H0z" fill="none" />
+          <path fill="#000" d="M7.5 10a.47.47 0 0 1-.35-.15l-3.5-3.5c-.2-.2-.2-.51 0-.71l3.5-3.5c.2-.2.51-.2.71 0s.2.51 0 .71L4.71 6l3.15 3.15c.2.2.2.51 0 .71c-.1.1-.23.15-.35.15z" />
+        </svg>
+      </button>
+
+      <button type="button" (click)="nextSlide(2)" aria-label="Next slide">
+        <svg xmlns="http://www.w3.org/2000/svg" width="1.3em" height="1.3em" viewBox="0 0 12 12">
+          <path d="M0 0h12v12H0z" fill="none" />
+          <path fill="#000" d="M4.5 10a.47.47 0 0 1-.35-.15c-.2-.2-.2-.51 0-.71L7.3 5.99L4.15 2.84c-.2-.2-.2-.51 0-.71s.51-.2.71 0l3.5 3.5c.2.2.2.51 0 .71l-3.5 3.5c-.1.1-.23.15-.35.15z" />
+        </svg>
+      </button>
+    </div>
+  </div>
+    <app-carousel [slides]="thirdSlides"></app-carousel>
+</section>
+
+<!-- <div id="carouselMultiple" class="carousel slide" data-bs-ends="stop" style="--bs-carousel-items: 3; --bs-carousel-items-gap: 1rem;">
+  <div class="d-flex justify-content-between align-items-center">
+    <h5 class="mb-0">Three at a time</h5>
+    <div>
+      <button class="btn-icon btn-sm" type="button" data-bs-target="#carouselMultiple" data-bs-slide="prev" style="--bs-carousel-control-icon-width: 1rem;">
+        <span class="carousel-icon-prev" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button class="btn-icon btn-sm" type="button" data-bs-target="#carouselMultiple" data-bs-slide="next" style="--bs-carousel-control-icon-width: 1rem;">
+        <span class="carousel-icon-next" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+  </div>
+  <div class="carousel-inner">
+    <div class="carousel-item active"><img src="..." class="d-block w-100 rounded-5" alt="..."></div>
+    <div class="carousel-item">
+      <video src="assets/images/projects/stash-tea/carousel-3/img-1.mp4" class="d-block w-100 rounded-5" alt="Video 1"></video>
+    </div>
+    <div class="carousel-item"><img src="..." class="d-block w-100 rounded-5" alt="..."></div>
+    <div class="carousel-item"><img src="..." class="d-block w-100 rounded-5" alt="..."></div>
+    <div class="carousel-item"><img src="..." class="d-block w-100 rounded-5" alt="..."></div>
+    <div class="carousel-item"><img src="..." class="d-block w-100 rounded-5" alt="..."></div>
+    <div class="carousel-item"><img src="..." class="d-block w-100 rounded-5" alt="..."></div>
+  </div>
+</div> -->
+
+<section class="padding-section d-flex flex-column align-items-start justify-content-center container gap-section">
+  <div class="text-content gap-4 d-flex flex-column">
+    <h3 class="m-0 subtitle-project text-capitalize">7. A memorable shopping experience</h3>
+    <p class="m-0">Since the site sells directly, every step of the path to purchase was redesigned with the same attention to brand identity:</p>
+    <!-- <div class="list-gap mb-0">
+      <p class="m-0 list-project">What did I deliver to the development team?</p>
+    </div> -->
+    <div class="d-flex flex-column list-gap mb-0 ps-0">
+      <p class="m-0 list-project"><strong>Discovery:</strong> navigation by flavor, mood, type, and format, plus a recommendation quiz.</p>
+      <p class="m-0 list-project"><strong>Product:</strong> a clear selection tool for product presentation (e.g., a single box or a 6-pack) and a visible call to purchase.</p>
+      <p class="m-0 list-project"><strong>Cart:</strong> a side panel featuring a progress indicator toward free shipping.</p>
+      <p class="m-0 list-project"><strong>Trust:</strong> reviews, product badges, and a store locator.</p>
+    </div>
+  </div>
+</section>
+
+<section class="carousel-container">
+  <div class="text-content container d-flex flex-row align-items-center justify-content-between mb-4 px-4 px-lg-3">
+    <div class="d-flex flex-row align-items-start gap-3">
+      <!-- Version Desktop -->
+      <svg class="quote__graphic d-none d-lg-block" viewBox="0 0 18 90" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path d="M4 2 C1 2 0 5 0 8 C0 11 2 13 5 13
+              C4 16 3 18 1 20 L3 21
+              C7 17 8 13 8 8 C8 4 7 2 4 2 Z" fill="#8499B7" />
+        <path d="M12 2 C9 2 8 5 8 8 C8 11 10 13 13 13
+              C12 16 11 18 9 20 L11 21
+              C15 17 16 13 16 8 C16 4 15 2 12 2 Z" fill="#8499B7" />
+        <path d="M8 25 V55" stroke="#8499B7" stroke-width="1.2" fill="none" />
+      </svg>
+
+      <!-- Version iPad -->
+      <svg class="quote__graphic d-none d-md-block d-lg-none" viewBox="0 0 18 90" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path d="M4 2 C1 2 0 5 0 8 C0 11 2 13 5 13
+              C4 16 3 18 1 20 L3 21
+              C7 17 8 13 8 8 C8 4 7 2 4 2 Z" fill="#8499B7" />
+        <path d="M12 2 C9 2 8 5 8 8 C8 11 10 13 13 13
+              C12 16 11 18 9 20 L11 21
+              C15 17 16 13 16 8 C16 4 15 2 12 2 Z" fill="#8499B7" />
+        <path d="M8 25 V110" stroke="#8499B7" stroke-width="1.2" fill="none" />
+      </svg>
+
+      <!-- Version Mobile -->
+      <svg class="quote__graphic d-block d-md-none d-lg-none" viewBox="0 0 18 90" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path d="M4 2 C1 2 0 5 0 8 C0 11 2 13 5 13
+              C4 16 3 18 1 20 L3 21
+              C7 17 8 13 8 8 C8 4 7 2 4 2 Z" fill="#8499B7" />
+        <path d="M12 2 C9 2 8 5 8 8 C8 11 10 13 13 13
+              C12 16 11 18 9 20 L11 21
+              C15 17 16 13 16 8 C16 4 15 2 12 2 Z" fill="#8499B7" />
+        <path d="M8 25 V150" stroke="#8499B7" stroke-width="1.2" fill="none" />
+      </svg>
+      <p class="m-0 col-11 col-lg-8">
+        We focus on creating a memorable shopping experience by providing multiple options and paths across various site categories, offering clear guidance to the user.
+      </p>
+    </div>
+    <div class="carousel-arrows d-none d-lg-flex">
+      <button type="button" (click)="prevSlide(3)" aria-label="Previous slide">
+        <svg xmlns="http://www.w3.org/2000/svg" width="1.3em" height="1.3em" viewBox="0 0 12 12">
+          <path d="M0 0h12v12H0z" fill="none" />
+          <path fill="#000" d="M7.5 10a.47.47 0 0 1-.35-.15l-3.5-3.5c-.2-.2-.2-.51 0-.71l3.5-3.5c.2-.2.51-.2.71 0s.2.51 0 .71L4.71 6l3.15 3.15c.2.2.2.51 0 .71c-.1.1-.23.15-.35.15z" />
+        </svg>
+      </button>
+
+      <button type="button" (click)="nextSlide(3)" aria-label="Next slide">
+        <svg xmlns="http://www.w3.org/2000/svg" width="1.3em" height="1.3em" viewBox="0 0 12 12">
+          <path d="M0 0h12v12H0z" fill="none" />
+          <path fill="#000" d="M4.5 10a.47.47 0 0 1-.35-.15c-.2-.2-.2-.51 0-.71L7.3 5.99L4.15 2.84c-.2-.2-.2-.51 0-.71s.51-.2.71 0l3.5 3.5c.2.2.2.51 0 .71l-3.5 3.5c-.1.1-.23.15-.35.15z" />
+        </svg>
+      </button>
+    </div>
+  </div>
+    <app-carousel [slides]="fourthSlides"></app-carousel>
+</section>
+
+<section class="padding-section d-flex flex-column align-items-start justify-content-center container gap-section">
+  <div class="text-content gap-4 d-flex flex-column">
+    <h3 class="m-0 subtitle-project text-capitalize">8. Handoff and coordination with development team</h3>
+    <p class="m-0">A dynamic system only works if the development team understands it thoroughly. I took responsibility for addressing the team's technical concerns and ensuring that the final build aligned with the design.</p>
+    <div class="d-flex flex-column list-gap mb-0 ps-0">
+      <p class="m-0 list-project"><strong>What I delivered:</strong></p>
+    </div>
+    <p class="m-0 list-project">
+      A component library, including all component states.
+    </p>
+    <p class="m-0 list-project">
+      Base tokens and theme tokens, with naming conventions aligned to the code.
+    </p>
+    <p class="m-0 list-project">
+      Guidelines on how each theme is applied to each component.
+    </p>
+    <p class="m-0 list-project">
+      Responsive specifications and accessibility requirements.
+    </p>
+  </div>
+</section>
+
+<section class="container px-4 px-lg-3">
+  <img class="image-project" src="assets/images/projects/stash-tea/image-5.png" alt="Stash Tea Project Image"/>
+</section>
+
+<section class="padding-section d-flex flex-column align-items-start justify-content-center container gap-section">
+  <div class="text-content gap-4 d-flex flex-column">
+    <h3 class="m-0 subtitle-project text-capitalize">9. Result</h3>
+    <p class="m-0">A featured card displaying sales data.</p>
+    <p class="m-0">We deliver a visually striking and immersive platform, with a system that automatically adapts its identity to each variety and functions across all devices, thanks to a comprehensive responsive architecture.</p>
+  </div>
+  <div class="d-flex flex-column align-items-start gap-3">
+    <div class="d-flex flex-row align-items-start gap-3">
+      <!-- Version Desktop -->
+      <svg class="quote__graphic d-none d-lg-block" viewBox="0 0 18 90" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path d="M4 2 C1 2 0 5 0 8 C0 11 2 13 5 13
+              C4 16 3 18 1 20 L3 21
+              C7 17 8 13 8 8 C8 4 7 2 4 2 Z" fill="#8499B7" />
+        <path d="M12 2 C9 2 8 5 8 8 C8 11 10 13 13 13
+              C12 16 11 18 9 20 L11 21
+              C15 17 16 13 16 8 C16 4 15 2 12 2 Z" fill="#8499B7" />
+        <path d="M8 25 V55" stroke="#8499B7" stroke-width="1.2" fill="none" />
+      </svg>
+
+      <!-- Version iPad -->
+      <svg class="quote__graphic d-none d-md-block d-lg-none" viewBox="0 0 18 90" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path d="M4 2 C1 2 0 5 0 8 C0 11 2 13 5 13
+              C4 16 3 18 1 20 L3 21
+              C7 17 8 13 8 8 C8 4 7 2 4 2 Z" fill="#8499B7" />
+        <path d="M12 2 C9 2 8 5 8 8 C8 11 10 13 13 13
+              C12 16 11 18 9 20 L11 21
+              C15 17 16 13 16 8 C16 4 15 2 12 2 Z" fill="#8499B7" />
+        <path d="M8 25 V110" stroke="#8499B7" stroke-width="1.2" fill="none" />
+      </svg>
+
+      <!-- Version Mobile -->
+      <svg class="quote__graphic d-block d-md-none d-lg-none" viewBox="0 0 18 90" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path d="M4 2 C1 2 0 5 0 8 C0 11 2 13 5 13
+              C4 16 3 18 1 20 L3 21
+              C7 17 8 13 8 8 C8 4 7 2 4 2 Z" fill="#8499B7" />
+        <path d="M12 2 C9 2 8 5 8 8 C8 11 10 13 13 13
+              C12 16 11 18 9 20 L11 21
+              C15 17 16 13 16 8 C16 4 15 2 12 2 Z" fill="#8499B7" />
+        <path d="M8 25 V150" stroke="#8499B7" stroke-width="1.2" fill="none" />
+      </svg>
+      <p class="m-0 col-11 col-lg-8">
+        +30% in website sales during the first month after launch. The client congratulated us on the result.
+      </p>
+    </div>
+      <div class="col-12 col-lg-8">
+        <a class="btn btn-outline-secondary py-3 text-capitalize col-12 col-lg-6 gap-3" href="https://www.stashtea.com/" target="_blank">
+          See the live page
+          <span class="arrow-wrapper">
+            <img class="arrow-icon arrow-current" src="assets/images/icons/arrow.svg" alt="Arrow icon">
+            <img class="arrow-icon arrow-incoming" src="assets/images/icons/arrow.svg" alt="Arrow icon">
+          </span>
+        </a>
+      </div>
+    </div>
+</section>
+
+<section class="container px-4 px-lg-3">
+  <div class="d-flex flex-column align-items-center justify-content-center col-12 col-lg-12 gap-4">
+    <video
+      #storyVideo
+      class="video-grid"
+      autoplay
+      muted
+      [muted]="true"
+      loop
+      playsinline
+      webkit-playsinline
+      preload="auto"
+      disablePictureInPicture
+      controlslist="nodownload nofullscreen noremoteplayback">
+      <source src="assets/video/stash-tea/video-result.mp4" type="video/mp4">
+    </video>
+  </div>
+</section>
+
+<section class="padding-section d-flex flex-column align-items-start justify-content-center container gap-section">
+  <div class="text-content gap-4 d-flex flex-column">
+    <h3 class="m-0 subtitle-project text-capitalize">10. Lessons Learned</h3>
+    <p class="m-0">Designing a system that adapts based on the product taught me that personalization also requires boundaries: well-defined rules allow each variation to appear unique without sacrificing coherence or accessibility. I also confirmed that coordinating closely with the development team from the start saves more time than any revisions made at the end.</p>
+  </div>
+</section>
+
+<!-- CREDITS -->
+<section class="padding-section-credits d-flex flex-column align-items-start justify-content-center container gap-section mt-0 pt-0">
+  <div class="text-content gap-4 d-flex flex-column px-3 px-lg-0">
+    <h3 class="mb-4 subtitle-project text-capitalize">Credits:</h3>
+    <div class="d-flex flex-column align-items-start gap-4 credit-container">
+      <div class="text-uppercase credit-title"><strong>AGENCY</strong></div>
+      <div class="credit-name">121 Corp</div>
+
+      <div class="credit-title"><strong>Art Directors</strong></div>
+      <div class="credit-name">Warren Ellison</div>
+
+      <div class="credit-title"><strong>UX/UI Design Coordinator, UI Design & QA</strong></div>
+      <div class="credit-name">Mario García</div>
+
+      <div class="credit-title"><strong>UX/UI Team</strong></div>
+      <div class="credit-name">Manuel Soto, Iván Vazquez</div>
+
+      <div class="credit-title"><strong>Developers</strong></div>
+      <div class="credit-name">Alejandro Tellez, Ricardo Tapia</div>
+
+      <div class="credit-title"><strong>Account Executive</strong></div>
+      <div class="credit-name">Maria Santander</div>
+    </div>
+  </div>
+</section>
+
+<section class="projects-shared">
+  <div class="d-flex flex-column align-items-center justify-content-center title-shared">
+    <span class="projects-eyebrow">SELECTED WORK & CASE STUDIES</span>
+    <h4 class="text-capitalize text-center">View more case Studies</h4>
+  </div>
+  <div class="cards-container container px-md-4">
+    <div class="d-flex flex-column flex-lg-row align-items-start justify-content-evenly gap-5 gap-lg-0 px-2">
+      <a [routerLink]="['/projects/stash-tea']" class="col-12 col-lg-5 text-decoration-none text-white">
+        <app-jelly-card></app-jelly-card>
+      </a>
+      <a [routerLink]="['/projects/landfrost']" class="col-12 col-lg-5 text-decoration-none text-white">
+        <app-landfrost-card></app-landfrost-card>
+        <!-- <app-roland-card customClass="dark-version text-white bg-transparent border-0"></app-roland-card> -->
+      </a>
+    </div>
+  </div>
+</section>

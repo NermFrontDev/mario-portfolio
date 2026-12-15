@@ -1,20 +1,45 @@
-<div class="carousel-viewport" #viewport>
-    <div class="carousel-track">
-      <img
-        #slide
-        *ngFor="let slide of slides"
-        [src]="slide.image"
-        [alt]="slide.alt"
-        class="carousel-slide">
-    </div>
-  </div>
 
-  <div class="carousel-dots">
-    <button
-      *ngFor="let slide of slides; let i = index"
-      type="button"
-      [class.active]="i === currentIndex"
-      (click)="goToSlide(i)"
-      [attr.aria-label]="'Slide ' + (i + 1)">
-    </button>
+<div class="carousel-viewport" #viewport>
+  <div class="carousel-track">
+
+    <ng-container *ngFor="let item of slides">
+
+      <!-- VIDEO -->
+      <video
+        *ngIf="item.video; else imageSlide"
+        #slide
+        #videoSlide
+        class="carousel-slide"
+        [src]="item.video"
+        [attr.aria-label]="item.alt"
+        muted
+        autoplay
+        loop
+        playsinline
+        webkit-playsinline
+        preload="auto">
+      </video>
+
+      <!-- IMAGE -->
+      <ng-template #imageSlide>
+        <img
+          #slide
+          [src]="item.image"
+          [alt]="item.alt"
+          class="carousel-slide">
+      </ng-template>
+
+    </ng-container>
+
   </div>
+</div>
+
+<div class="carousel-dots">
+  <button
+    *ngFor="let item of slides; let i = index"
+    type="button"
+    [class.active]="i === currentIndex"
+    (click)="goToSlide(i)"
+    [attr.aria-label]="'Slide ' + (i + 1)">
+  </button>
+</div>

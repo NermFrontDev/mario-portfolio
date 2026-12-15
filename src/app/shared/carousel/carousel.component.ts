@@ -1,17 +1,21 @@
-import { CommonModule } from '@angular/common';
+
 import {
   Component,
   ElementRef,
   Input,
-  OnInit,
   QueryList,
   ViewChild,
   ViewChildren,
+  AfterViewInit,
+  OnDestroy,
 } from '@angular/core';
+
+import { CommonModule } from '@angular/common';
 
 export interface CarouselSlide {
   image: string;
-  alt: string;
+  video?: string;
+  alt?: string;
 }
 
 @Component({
@@ -21,20 +25,117 @@ export interface CarouselSlide {
   templateUrl: './carousel.component.html',
   styleUrls: ['./carousel.component.scss'],
 })
-export class CarouselComponent {
-  @Input() slides: CarouselSlide[] = [];
+export class CarouselComponent implements AfterViewInit, OnDestroy {
 
+  @Input() slides: CarouselSlide[] = [];
   @Input() description = '';
 
   @ViewChild('viewport')
   viewport!: ElementRef<HTMLElement>;
 
   @ViewChildren('slide')
-  slideElements!: QueryList<ElementRef<HTMLImageElement>>;
+  slideElements!: QueryList<ElementRef<HTMLElement>>;
+
+  @ViewChildren('videoSlide')
+  videoElements!: QueryList<ElementRef<HTMLVideoElement>>;
 
   currentIndex = 0;
 
+  private videoObserver?: IntersectionObserver;
+  private visibleVideos = new WeakSet<HTMLVideoElement>();
+
+  ngAfterViewInit(): void {
+    this.initVideoObserver();
+
+    this.videoElements.changes.subscribe(() => {
+      this.observeVideos();
+    });
+  }
+
+  private initVideoObserver(): void {
+
+    if (!('IntersectionObserver' in window)) {
+      this.videoElements.forEach(({ nativeElement }) => {
+        this.prepareVideo(nativeElement);
+        this.playVideo(nativeElement);
+      });
+      return;
+    }
+
+    this.videoObserver = new IntersectionObserver(
+      (entries) => {
+
+        entries.forEach((entry) => {
+          const video = entry.target as HTMLVideoElement;
+
+          if (entry.isIntersecting) {
+            this.visibleVideos.add(video);
+            this.playVideo(video);
+          } else {
+            this.visibleVideos.delete(video);
+            video.pause();
+          }
+        });
+
+      },
+      {
+        root: this.viewport.nativeElement,
+        threshold: 0.25,
+      }
+    );
+
+    this.observeVideos();
+  }
+
+  private observeVideos(): void {
+
+    this.videoElements.forEach(({ nativeElement }) => {
+
+      const video = nativeElement;
+
+      this.prepareVideo(video);
+
+      this.videoObserver?.observe(video);
+
+    });
+
+  }
+
+  private prepareVideo(video: HTMLVideoElement): void {
+
+    video.muted = true;
+    video.defaultMuted = true;
+    video.autoplay = true;
+    video.loop = true;
+    video.playsInline = true;
+    video.setAttribute('muted', '');
+    video.setAttribute('playsinline', '');
+    video.setAttribute('webkit-playsinline', '');
+
+    video.addEventListener('canplay', () => {
+      if (this.visibleVideos.has(video)) {
+        this.playVideo(video);
+      }
+    });
+
+  }
+
+  private playVideo(video: HTMLVideoElement): void {
+
+    video.muted = true;
+
+    const promise = video.play();
+
+    if (promise !== undefined) {
+      promise.catch((error) => {
+        console.warn('Video autoplay blocked:', error);
+      });
+    }
+
+  }
+
   goToSlide(index: number): void {
+
     const total = this.slides.length;
     if (!total) return;
 
@@ -54,6 +155,7 @@ export class CarouselComponent {
       left: position,
       behavior: 'smooth',
     });
+
   }
 
   nextSlide(): void {
@@ -67,4 +169,9 @@ export class CarouselComponent {
       this.goToSlide(this.currentIndex - 1);
     }
   }
+
+  ngOnDestroy(): void {
+    this.videoObserver?.disconnect();
+  }
+
 }

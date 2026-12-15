@@ -50,6 +50,27 @@
   }
 }
 
+/* .carousel-viewport {
+  width: 100%;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+}
+
+.carousel-track {
+  display: flex;
+  gap: 20px;
+}
+
+.carousel-slide {
+  flex: 0 0 auto;
+  display: block;
+  object-fit: cover;
+}
+
+video.carousel-slide {
+  pointer-events: none;
+} */
+
 @media (width < 576px) {
   .carousel-dots {
     display: flex;

@@ -47,7 +47,7 @@ export class TestimonialsComponent implements OnInit, OnDestroy {
       id: 3,
       name: 'Erick Barahona',
       position: 'Sr .NET Developer.',
-      image: 'assets/images/testimonials/testimonial-3.png',
+      image: 'assets/images/testimonials/testimonial-3.webp',
       highlight:
         'Mario is an incredible UX/UI Designer;',
       text:

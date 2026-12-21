@@ -1,5 +1,5 @@
 import { CommonModule } from '@angular/common';
-import { Component, ElementRef, QueryList, ViewChild, ViewChildren } from '@angular/core';
+import { Component, ElementRef, HostListener, QueryList, ViewChild, ViewChildren } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import { CarouselComponent, CarouselSlide } from 'src/app/shared/carousel/carousel.component';
 import { LandfrostCardComponent } from 'src/app/shared/landfrost-card/landfrost-card.component';
@@ -21,6 +21,22 @@ import { JellyCardComponent } from 'src/app/shared/jelly-card/jelly-card.compone
 export class StashTeaComponent {
 
   isScrolled = false;
+  private lastScrollPosition = 0;
+
+  @HostListener('window:scroll', [])
+  onWindowScroll(): void {
+    const currentScrollPosition = window.scrollY;
+
+    if (currentScrollPosition > this.lastScrollPosition) {
+      // Scroll hacia abajo
+      this.isScrolled = true;
+    } else if (currentScrollPosition < this.lastScrollPosition) {
+      // Scroll hacia arriba
+      this.isScrolled = false;
+    }
+
+    this.lastScrollPosition = currentScrollPosition;
+  }
 
   @ViewChildren(CarouselComponent)
   carousels!: QueryList<CarouselComponent>;

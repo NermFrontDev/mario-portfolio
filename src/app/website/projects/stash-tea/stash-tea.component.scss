@@ -11,18 +11,19 @@
 
 
 /* ======================== Hero Section ======================== */
-.hero-belly {
+video.video-grid {
+  display: block;
   width: 100%;
   max-width: 100%;
-  object-fit: cover;
   height: auto;
+  object-fit: cover;
   border-bottom-left-radius: 24px;
   border-bottom-right-radius: 24px;
   transition: width 0.3s ease;
 }
 
-.hero-belly--scrolled {
-  width: calc(100% - 40px) !important;
+video.video-grid.hero-tea--scrolled {
+  width: calc(100% - 40px);
 }
 
 .project-subtitle {
@@ -110,12 +111,6 @@
     font-size: 24px;
     line-height: 1;
   }
-}
-
-video.video-grid {
-  border-radius: 24px;
-  width: 100%;
-  max-width: 100%;
 }
 
 .btn-outline-secondary {
@@ -214,7 +209,7 @@ video.video-grid {
   .title-shared {
     color: #2b2b2b !important;
     .projects-eyebrow {
-      /* font-family: "Barlow", sans-serif; */
+      font-family: "Barlow", sans-serif;
       font-size: 16px;
     }
     h4 {
@@ -233,7 +228,7 @@ video.video-grid {
   .projects-shared {
     .title-shared {
       .projects-eyebrow {
-        /* font-family: "Barlow", sans-serif; */
+        font-family: "Barlow", sans-serif;
         font-size: 16px;
       }
       h4 {
@@ -256,7 +251,7 @@ video.video-grid {
   .projects-shared {
     .title-shared {
       .projects-eyebrow {
-        /* font-family: "Barlow", sans-serif; */
+        font-family: "Barlow", sans-serif;
         font-size: 16px;
       }
       h4 {

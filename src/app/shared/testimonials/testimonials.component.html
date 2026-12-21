@@ -15,15 +15,15 @@
           " [style.--position]="
             getPosition(i)
           ">
-          <div class="d-flex flex-row align-items-center justify-content-center gap-4">
+          <div class="d-flex flex-row align-items-center justify-content-center gap-5">
             <!-- FOTO -->
             <div class="testimonial-avatar">
               <img [src]="testimonial.image" [alt]="testimonial.name" />
             </div>
             <!-- INFORMACIÓN -->
-            <div class="testimonial-information col-12 col-lg-7">
+            <div class="testimonial-information col-12 col-lg-7 d-flex flex-column align-items-start justify-content-center gap-4">
               <!-- TESTIMONIO -->
-              <p class="testimonial-text">
+              <p class="testimonial-text text-start">
                 <strong>
                   {{ testimonial.highlight }}
                 </strong>
@@ -51,15 +51,15 @@
       <div class="carousel-inner mt-5">
         <div *ngFor="let testimonial of testimonials; let i = index" class="carousel-item"
           [class.active]="i === 0">
-          <div class="d-flex flex-column align-items-center justify-content-center gap-4">
+          <div class="d-flex flex-column align-items-center justify-content-center gap-5">
             <!-- FOTO -->
             <div class="testimonial-avatar">
               <img [src]="testimonial.image" [alt]="testimonial.name" />
             </div>
             <!-- INFORMACIÓN -->
-            <div class="testimonial-information col-12 col-lg-7">
+            <div class="testimonial-information col-12 col-lg-7 d-flex flex-column align-items-start justify-content-center gap-4">
               <!-- TESTIMONIO -->
-              <p class="testimonial-text">
+              <p class="testimonial-text text-start">
                 <strong>
                   {{ testimonial.highlight }}
                 </strong>

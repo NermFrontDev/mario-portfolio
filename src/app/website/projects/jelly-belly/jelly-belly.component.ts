@@ -117,7 +117,7 @@ export class JellyBellyComponent {
     alt: `Jelly Belly creative concept ${i + 1}`,
   }));
 
-  secondSlides: CarouselSlide[] = Array.from({ length: 5 }, (_, i) => ({
+  secondSlides: CarouselSlide[] = Array.from({ length: 6 }, (_, i) => ({
     image: `${this.imagePathJB}/carousel-2/img-${i + 1}.webp`,
     alt: `Jelly Belly design exploration ${i + 1}`,
   }));

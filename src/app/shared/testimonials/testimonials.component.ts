@@ -25,7 +25,7 @@ export class TestimonialsComponent implements OnInit, OnDestroy {
       id: 1,
       name: 'Arantza Ávila',
       position: 'Project Manager',
-      image: 'assets/images/testimonials/testimonial-1.png',
+      image: 'assets/images/testimonials/testimonial-1.webp',
       highlight:
         'Mario is super hands-on, always willing to help,',
       text:
@@ -36,7 +36,7 @@ export class TestimonialsComponent implements OnInit, OnDestroy {
       id: 2,
       name: 'Charles Caguioa',
       position: 'Creative Operations',
-      image: 'assets/images/testimonials/testimonial-2.png',
+      image: 'assets/images/testimonials/testimonial-2.webp',
       highlight:
         'Mario exemplifies design excellence,',
       text:

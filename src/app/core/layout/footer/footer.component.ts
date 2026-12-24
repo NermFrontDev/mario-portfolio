@@ -20,6 +20,11 @@ export class FooterComponent {
     return this.router.url.startsWith('/projects/');
   }
 
+  get isAboutPage(): boolean {
+    const path = this.router.url.split(/[?#]/)[0];
+    return path === '/about' || path.startsWith('/about/');
+  }
+
   ngOnInit(): void {
       AOS.init({
         /* offset: 120, */ // offset (in px) from the original trigger point

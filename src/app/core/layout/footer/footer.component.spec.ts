@@ -37,7 +37,14 @@ describe('FooterComponent', () => {
     expect(fixture.nativeElement.querySelector('footer > .container:first-child > .footer-divider')).toBeNull();
   });
 
-  it('shows the first divider outside project pages', () => {
+  it('hides the first divider on the about page', () => {
+    currentUrl = '/about';
+    fixture.detectChanges();
+
+    expect(fixture.nativeElement.querySelector('footer > .container:first-child > .footer-divider')).toBeNull();
+  });
+
+  it('shows the first divider outside project and about pages', () => {
     expect(fixture.nativeElement.querySelector('footer > .container:first-child > .footer-divider')).not.toBeNull();
   });
 });

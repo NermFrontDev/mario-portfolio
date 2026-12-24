@@ -1,0 +1,102 @@
+<section class="work-section" id="work">
+  <div class="container">
+    <div class="work-section__header">
+      <p class="work-section__eyebrow text-dark" data-aos="fade-in" data-aos-duration="500">Selected work &amp; case studies</p>
+      <h2 class="work-section__title text-dark" data-aos="fade-up">Shaping Digital Products</h2>
+      <p class="work-section__subtitle text-dark" data-aos="fade-up" data-aos-delay="400">
+        I lead design teams and creative direction to build scalable products
+        that align user needs with business goals.
+      </p>
+    </div>
+  </div>
+
+  <div class="work-stack container px-3">
+
+    <!-- Card 1 — Jelly Belly -->
+    <a [routerLink]="['/projects/jelly-belly']" class="container work-stack__item-link text-decoration-none">
+      <article class="work-stack__item" style="--i:0;">
+        <div class="work-card">
+          <div class="work-card__media d-none d-lg-block"
+            style="background-image:url('/assets/images/home/works-cards/jelly-belly.webp');"></div>
+            <!-- mobile image -->
+          <div class="work-card__media d-md-block d-lg-none"
+            style="background-image:url('/assets/images/home/works-cards/jelly-belly-mobile.webp');"></div>
+          <div class="work-card__content">
+            <p class="work-card__eyebrow">E-Commerce &bull; UX/UI Design &bull; Design System</p>
+            <h3 class="work-card__title">Jelly Belly</h3>
+            <p class="work-card__desc">
+              Streamlined product discovery, curated collection showcases, and
+              interactive flavor pairing journeys. Built a cohesive UI design
+              system to enhance user engagement and drive online sales.
+            </p>
+            <a [routerLink]="['/projects/jelly-belly']" class="work-card__cta">
+              Read case study
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </article>
+    </a>
+
+    <!-- Card 2 — Stash Tea -->
+    <a [routerLink]="['projects/stash-tea']" class="container work-stack__item-link text-decoration-none">
+      <article class="work-stack__item" style="--i:1;">
+        <div class="work-card">
+          <div class="work-card__media d-none d-lg-block" style="background-image:url('/assets/images/home/works-cards/stash.webp');">
+          </div>
+          <!-- mobile image -->
+          <div class="work-card__media d-block d-lg-none" style="background-image:url('/assets/images/home/works-cards/stash-mobile.webp');">
+          </div>
+          <div class="work-card__content">
+            <p class="work-card__eyebrow">E-Commerce &bull; UX Design &bull; Product Discovery</p>
+            <h3 class="work-card__title">Stash Tea</h3>
+            <p class="work-card__desc">
+              Simplified product discovery across 250+ unique tea blends,
+              custom gifts, and teaware. Created a warm, brand-focused UI
+              system that simplifies product discovery and boosts conversion.
+            </p>
+            <a [routerLink]="['/projects/stash-tea']" class="work-card__cta">
+              Read case study
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </article>
+    </a>
+
+    <!-- Card 3 — Land O' Frost -->
+    <a routerLink="projects/landfrost" class="container work-stack__item-link text-decoration-none">
+      <article class="work-stack__item" style="--i:2;">
+        <div class="work-card work-card--light">
+          <div class="work-card__media d-none d-lg-block" style="background-image:url('/assets/images/home/works-cards/land-frost.webp');">
+          </div>
+          <!-- mobile image -->
+          <div class="work-card__media d-block d-lg-none" style="background-image:url('/assets/images/home/works-cards/land-frost-mobile.webp');">
+          </div>
+          <div class="work-card__content text-dark">
+            <p class="work-card__eyebrow text-dark">CPG Web Design &bull; Recipe &amp; Product Discovery</p>
+            <h3 class="work-card__title text-dark">Land O&rsquo; Frost</h3>
+            <p class="work-card__desc text-dark">
+              Integrated interactive store locators and dynamic recipe hubs to
+              drive offline purchase intent. Developed an accessible, scalable
+              UI system that highlights product freshness and nutritional value.
+            </p>
+            <a routerLink="projects/landfrost" class="work-card__cta">
+              Read case study
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </article>
+    </a>
+  </div>
+</section>

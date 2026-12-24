@@ -10,6 +10,8 @@
   --Reckless-font-italic: italic;
 
   --Reckless-Light-font-family: "Reckless-Light", Helvetica;
+
+  --Reckless-Heavy-font-family: "Reckless-Heavy", Helvetica;
 }
 
 /* ========= Gotham Font Family ========= */
@@ -40,6 +42,13 @@
   font-family: "Reckless-Light";
   src: url("assets/fonts/Reckless-Light.woff")
     format("woff");
+  font-weight: normal;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Reckless-Heavy";
+  src: url("assets/fonts/Reckless-Heavy.woff2")
+    format("woff2");
   font-weight: normal;
   font-style: normal;
 }

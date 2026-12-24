@@ -10,6 +10,7 @@ import { ProjectsCardsComponent } from 'src/app/shared/projects-cards/projects-c
   standalone: true,
   imports: [
     CommonModule,
+    RouterLink,
     TestimonialsComponent,
     ProjectsCardsComponent
 ],
@@ -30,36 +31,13 @@ export class HomeComponent implements AfterViewInit, OnDestroy {
     })
   }
 
-  @ViewChild('awardTitle')
-  awardTitle!: ElementRef<HTMLHeadingElement>;
-
   @ViewChild('heroVideo')
   heroVideo?: ElementRef<HTMLVideoElement>;
 
-  private observer?: IntersectionObserver;
-  private animationFrame?: number;
   private videoCleanupFns: Array<() => void> = [];
 
   ngAfterViewInit(): void {
     this.initHeroVideo();
-
-    this.observer = new IntersectionObserver(
-      (entries) => {
-        const entry = entries[0];
-
-        if (entry.isIntersecting) {
-          this.animatePercentage();
-
-          // Para que la animación ocurra solo una vez
-          this.observer?.disconnect();
-        }
-      },
-      {
-        threshold: 0.5
-      }
-    );
-
-    this.observer.observe(this.awardTitle.nativeElement);
   }
 
   private initHeroVideo(): void {
@@ -118,39 +96,7 @@ export class HomeComponent implements AfterViewInit, OnDestroy {
     });
   }
 
-  private animatePercentage(): void {
-    const element = this.awardTitle.nativeElement;
-    const target = 45;
-    const duration = 2400;
-    const start = performance.now();
-
-    const animate = (currentTime: number) => {
-      const progress = Math.min(
-        (currentTime - start) / duration,
-        1
-      );
-
-      const value = Math.floor(progress * target);
-
-      element.textContent = `${value}%`;
-
-      if (progress < 1) {
-        this.animationFrame = requestAnimationFrame(animate);
-      } else {
-        element.textContent = `${target}%`;
-      }
-    };
-
-    this.animationFrame = requestAnimationFrame(animate);
-  }
-
   ngOnDestroy(): void {
-    this.observer?.disconnect();
-
-    if (this.animationFrame) {
-      cancelAnimationFrame(this.animationFrame);
-    }
-
     this.videoCleanupFns.forEach((cleanup) => cleanup());
     this.videoCleanupFns = [];
   }

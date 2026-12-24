@@ -159,42 +159,520 @@ p, h1, h2, h3, h4, h5, h6, span, li, a, button {
   line-height: 3.25rem;
   font-weight: 600;
 }
-.awards-cards {
-  .award-container {
-    width: 384px;
-    height: 250px;
-    /* .award-image {
-      width: 200px;
-      max-width: 100%;
-      height: auto;
-    } */
-    .award-desc {
-      font-size: 14px;
+
+.trust-bento {
+  display: grid;
+  grid-template-columns: minmax(320px, 0.92fr) minmax(0, 1.58fr);
+  grid-template-rows: minmax(290px, 1.12fr) minmax(245px, 0.88fr);
+  grid-template-areas:
+    "about skills"
+    "about awards";
+  gap: 20px;
+  align-items: stretch;
+}
+
+// ==========================================================================
+// About Card (Left Column)
+// ==========================================================================
+
+.about-card {
+  grid-area: about;
+  position: relative;
+  overflow: clip;
+  border-radius: 24px;
+  min-block-size: 560px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  isolation: isolate;
+  background-color: #0a211f;
+
+  &__bg {
+    position: absolute;
+    inset: 0;
+    inline-size: 100%;
+    block-size: 100%;
+    display: block;
+    object-fit: cover;
+    object-position: center 18%;
+    z-index: 0;
+    transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  &:hover &__bg {
+    transform: scale(1.03);
+  }
+
+  &__content {
+    position: relative;
+    z-index: 1;
+    padding: clamp(2rem, 3vw, 2.5rem);
+    padding-top: 10rem;
+    background: linear-gradient(
+      180deg,
+      rgba(10, 33, 31, 0) 0%,
+      rgba(10, 33, 31, 0.72) 48%,
+      rgba(10, 33, 31, 0.98) 100%
+    );
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: flex-start;
+    gap: 0.95rem;
+  }
+
+  &__eyebrow {
+    font-family: var(--Gotham-font-family);
+    font-size: 0.78rem;
+    letter-spacing: 0.08em;
+    color: rgba(255, 255, 255, 0.85);
+  }
+
+  &__title {
+    font-family: var(--Reckless-font-family);
+    font-size: clamp(2rem, 2.6vw, 2.75rem);
+    line-height: 1.08;
+    font-weight: 400;
+    color: #ffffff;
+  }
+
+  &__text {
+    font-family: var(--Gotham-font-family);
+    font-size: clamp(0.86rem, 0.95vw, 0.94rem);
+    line-height: 1.5;
+    color: rgba(255, 255, 255, 0.88);
+  }
+
+  .btn-outline-about {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.55rem;
+    margin-top: 0.5rem;
+    padding: 15px 30px;
+    width: max-content;
+    border: 1px solid rgba(255, 255, 255, 0.75);
+    border-radius: 999px;
+    color: #ffffff;
+    background: transparent;
+    text-decoration: none;
+    font-family: var(--Gotham-font-family);
+    font-size: 0.82rem;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    transition: border-color 0.3s ease, color 0.3s ease;
+
+    &::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-color: #ffffff;
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform 0.35s ease;
+      z-index: -1;
+      border-radius: inherit;
+    }
+
+    svg {
+      position: relative;
+      z-index: 1;
+      transition: transform 0.2s ease;
+    }
+
+    &:hover,
+    &:focus-visible {
+      border-color: #ffffff;
+      color: #141a25;
+
+      &::before {
+        transform: scaleX(1);
+      }
+
+      svg {
+        transform: translateX(3px);
+      }
     }
   }
-  .award-1 {
-    background: #8DFDBA;
-    .award-image {
-      width: 190px;
-      max-width: 100%;
-      height: auto;
+}
+
+// ==========================================================================
+// Skills / Capabilities Card (Right Top)
+// ==========================================================================
+
+.skills-card {
+  grid-area: skills;
+  container: skills / inline-size;
+  position: relative;
+  overflow: clip;
+  border-radius: 24px;
+  min-block-size: 300px;
+  background-color: #154558;
+  isolation: isolate;
+
+  &__bg {
+    position: absolute;
+    inset: 0;
+    inline-size: 100%;
+    block-size: 100%;
+    display: block;
+    object-fit: cover;
+    object-position: center bottom;
+    z-index: 0;
+  }
+
+  &__list {
+    position: relative;
+    z-index: 1;
+    inline-size: 100%;
+    block-size: 100%;
+  }
+}
+
+.skill-pill {
+  position: absolute;
+  display: inline-flex;
+  align-items: center;
+  gap: 2.2cqi;
+  border-radius: 1.6cqi;
+  font-family: var(--Gotham-font-family);
+  font-size: clamp(0.82rem, 2.3cqi, 1.15rem);
+  font-weight: 500;
+  line-height: 1.1;
+  white-space: nowrap;
+  box-shadow: 0 10px 26px rgba(7, 25, 34, 0.22);
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease;
+
+  > span {
+    color: inherit;
+  }
+
+  &__thumb {
+    block-size: 100%;
+    aspect-ratio: 1.55 / 1;
+    border-radius: 1cqi;
+    object-fit: cover;
+    display: block;
+    flex-shrink: 0;
+  }
+
+  &:hover {
+    transform: rotate(0deg) scale(1.04) translateY(-2px);
+    box-shadow: 0 16px 34px rgba(7, 25, 34, 0.3);
+    z-index: 10;
+  }
+
+  &--web-ui {
+    top: 16%;
+    left: 3.5%;
+    height: 27%;
+    padding: 1.1cqi 3.2cqi 1.1cqi 1.1cqi;
+    background-color: #1f5440;
+    color: #ffffff;
+    transform: rotate(-15deg);
+    z-index: 2;
+
+    .skill-pill__thumb {
+      object-position: 86% center;
     }
   }
-  .award-2 {
-    background: #EEF3E4;
-    .award-image {
-      width: 125px;
-      max-width: 100%;
-      height: auto;
+
+  &--ad {
+    top: 10%;
+    left: 38.5%;
+    padding: 2.3cqi 3.1cqi;
+    background-color: #3d7eca;
+    color: #ffffff;
+    transform: rotate(38deg);
+    z-index: 3;
+  }
+
+  &--web-app {
+    top: 8.5%;
+    right: 12.5%;
+    padding: 2.4cqi 3.3cqi;
+    background-color: #eff1e6;
+    color: #1c3a30;
+    transform: rotate(9deg);
+    z-index: 2;
+  }
+
+  &--ai {
+    top: 49%;
+    left: 41%;
+    padding: 2.2cqi 3.3cqi;
+    background: linear-gradient(
+      135deg,
+      rgba(147, 83, 186, 0.78) 0%,
+      rgba(196, 128, 214, 0.68) 100%
+    );
+    border: 1px solid rgba(255, 255, 255, 0.38);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    color: #ffffff;
+    transform: rotate(8deg);
+    z-index: 5;
+  }
+
+  &--ux {
+    bottom: 9.5%;
+    left: 17.5%;
+    height: 26.5%;
+    padding: 1.1cqi 3.1cqi 1.1cqi 1.1cqi;
+    background-color: #d8ff85;
+    color: #141a25;
+    transform: rotate(-9deg);
+    z-index: 3;
+
+    .skill-pill__thumb {
+      object-position: center center;
+    }
+  }
+
+  &--email {
+    top: 39%;
+    right: 3.5%;
+    height: 26.5%;
+    padding: 1.1cqi 3.1cqi 1.1cqi 1.1cqi;
+    background-color: #8dfdba;
+    color: #141a25;
+    transform: rotate(-22deg);
+    z-index: 4;
+
+    .skill-pill__thumb {
+      object-position: center center;
+    }
+  }
+
+  &--social {
+    bottom: 7%;
+    right: 6%;
+    padding: 2.3cqi 3.4cqi;
+    background-color: #10356b;
+    color: #ffffff;
+    transform: rotate(21deg);
+    z-index: 6;
+  }
+}
+
+// ==========================================================================
+// Awards Row (Right Bottom)
+// ==========================================================================
+
+.awards-row {
+  grid-area: awards;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.award-card {
+  border-radius: 18px;
+  padding: clamp(1.75rem, 2.5vw, 2.25rem);
+  min-block-size: 245px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1.5rem;
+  transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+
+  &:hover {
+    transform: translateY(-4px);
+  }
+
+  &__logo {
+    max-inline-size: 100%;
+    block-size: auto;
+    display: block;
+  }
+
+  &__desc {
+    font-family: var(--Gotham-font-family);
+    font-size: 0.88rem;
+    line-height: 1.35;
+    color: #141a25;
+    max-inline-size: 28ch;
+  }
+
+  &--webby {
+    background-color: #8dfdba;
+
+    .award-card__logo {
+      inline-size: 195px;
+    }
+  }
+
+  &--inc {
+    background-color: #d8ff85;
+
+    .award-card__logo {
+      inline-size: 122px;
       mix-blend-mode: multiply;
     }
   }
-  .award-3 {
-    background: #D8FF85;
-    .award-title-1 {
-      font-family: var(--Reckless-font-family);
-      font-size: 100px;
+}
+
+// ==========================================================================
+// Responsive: Skills Container & Breakpoints
+// ==========================================================================
+
+@container skills (inline-size < 500px) {
+  .skill-pill {
+    gap: 3cqi;
+    border-radius: 3.4cqi;
+    font-size: clamp(0.85rem, 4.3cqi, 1.15rem);
+
+    &__thumb {
+      border-radius: 2.2cqi;
     }
+
+    &--web-ui {
+      top: 7%;
+      left: 11%;
+      height: 14%;
+      padding: 1.8cqi 5cqi 1.8cqi 1.8cqi;
+      transform: rotate(-11deg);
+      z-index: 2;
+    }
+
+    &--web-app {
+      top: 25.5%;
+      left: 7%;
+      right: auto;
+      padding: 4.3cqi 6cqi;
+      transform: rotate(9deg);
+      z-index: 3;
+    }
+
+    &--ad {
+      top: 25%;
+      left: auto;
+      right: 1%;
+      padding: 4.2cqi 5.2cqi;
+      transform: rotate(34deg);
+      z-index: 4;
+    }
+
+    &--ai {
+      top: 41.5%;
+      left: 31%;
+      padding: 4.2cqi 5.8cqi;
+      transform: rotate(8deg);
+      z-index: 5;
+    }
+
+    &--ux {
+      top: 52.5%;
+      bottom: auto;
+      left: 3%;
+      height: 13.5%;
+      padding: 1.8cqi 5.2cqi 1.8cqi 1.8cqi;
+      transform: rotate(-8deg);
+      z-index: 3;
+    }
+
+    &--email {
+      top: 66.5%;
+      left: 23%;
+      right: auto;
+      height: 14%;
+      padding: 1.8cqi 5cqi 1.8cqi 1.8cqi;
+      transform: rotate(-20deg);
+      z-index: 4;
+    }
+
+    &--social {
+      bottom: 4.5%;
+      right: 13%;
+      padding: 4.4cqi 6.6cqi;
+      transform: rotate(4deg);
+      z-index: 6;
+    }
+  }
+}
+
+@media (max-width: 991px) {
+  .trust-bento {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto auto auto;
+    grid-template-areas:
+      "about"
+      "skills"
+      "awards";
+    gap: 20px;
+  }
+
+  .about-card {
+    min-block-size: 500px;
+  }
+
+  .skills-card {
+    aspect-ratio: 16 / 9;
+    min-block-size: 320px;
+  }
+}
+
+@media (max-width: 767px) {
+  .awards-section {
+    padding-inline: 1.25rem;
+  }
+
+  .about-card {
+    min-block-size: 470px;
+    border-radius: 22px;
+
+    &__content {
+      padding: 1.75rem;
+      padding-top: 8rem;
+    }
+
+    &__title {
+      font-size: clamp(2.1rem, 9vw, 2.6rem);
+    }
+
+    .btn-outline-about {
+      padding: 14px 28px;
+    }
+  }
+
+  .skills-card {
+    aspect-ratio: 3 / 4.2;
+    min-block-size: 460px;
+    border-radius: 22px;
+  }
+
+  .awards-row {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .award-card {
+    min-block-size: 250px;
+    border-radius: 18px;
+    padding: 2rem 1.75rem;
+
+    &--webby .award-card__logo {
+      inline-size: 185px;
+    }
+
+    &--inc .award-card__logo {
+      inline-size: 120px;
+    }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .about-card__bg,
+  .btn-outline-about,
+  .btn-outline-about::before,
+  .btn-outline-about svg,
+  .skill-pill,
+  .award-card {
+    transition: none;
   }
 }
 
@@ -714,12 +1192,6 @@ $wk-border: rgba(#1c1a17, 0.18);
     &__cta {
       width: 100%;
       justify-content: center;
-    }
-  }
-
-  .awards-cards {
-    .award-container {
-      width: 360px;
     }
   }
 }

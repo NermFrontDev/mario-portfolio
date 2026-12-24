@@ -3,6 +3,7 @@ import { CommonModule } from '@angular/common';
 import { TestimonialsComponent } from "src/app/shared/testimonials/testimonials.component";
 import * as AOS from 'aos';
 import { RouterLink } from '@angular/router';
+import { ProjectsCardsComponent } from 'src/app/shared/projects-cards/projects-cards.component';
 
 @Component({
   selector: 'app-home',
@@ -10,7 +11,7 @@ import { RouterLink } from '@angular/router';
   imports: [
     CommonModule,
     TestimonialsComponent,
-    RouterLink
+    ProjectsCardsComponent
 ],
   templateUrl: './home.component.html',
   styleUrls: ['./home.component.scss']
